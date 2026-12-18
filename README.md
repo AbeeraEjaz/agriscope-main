@@ -20,8 +20,48 @@
 
 **AgriScope** is an end-to-end **AI for Earth Observation (AI4EO)** and **GeoData Science** platform engineered to bridge the gap between satellite remote sensing, soil hydrology, and farm-level decision-making. By fusing **Copernicus Sentinel-2** multispectral imagery, soil physical & moisture profiles, agro-meteorological reanalysis (**NASA POWER** & **Open-Meteo**), and agronomic physics (**FAO-56 Penman-Monteith Evapotranspiration**) with uncertainty-aware machine learning, AgriScope delivers precision irrigation recommendations and crop health diagnostics.
 
-> 🌾 **Ground-Truth Field Validation (30 Agricultural Plots):**  
-> Unlike purely theoretical remote sensing pipelines, AgriScope is backed by **primary field research conducted across 30 real agricultural fields (plots)**. Ground-level soil characteristics, crop phenology, and irrigation logs were collected and paired with multi-temporal Sentinel-2 observations to calibrate and validate the soil-water balance and machine learning models.
+> 🌾 **Real Ground-Truth Field Validation — 30 Live Agricultural Plots:**  
+> Unlike purely theoretical remote sensing pipelines or synthetic datasets, AgriScope is backed by **primary, real-world field research conducted across 30 live agricultural fields (plots)**. Ground-level soil characteristics, moisture retention, crop phenology, and actual irrigation logs were physically collected and paired with multi-temporal Sentinel-2 observations to calibrate and validate the soil-water balance and machine learning models.
+
+---
+
+## 🛰️ Real-World Ground-Truth Field Data (30 Live Agricultural Plots)
+
+> ✅ **Not Synthetic — 100% Primary Field Research**
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌱 Ground Data Collected Across 30 Fields</h3>
+      <ul>
+        <li><b>Soil Physical Properties:</b> Texture class, bulk density, field capacity, wilting point & moisture retention curves.</li>
+        <li><b>Moisture & Irrigation Logs:</b> Actual field irrigation events, water application depth & soil water depletion tracking.</li>
+        <li><b>Crop Phenology:</b> Stage-wise crop growth, sowing/harvest dates & crop coefficients (<i>Kc</i>).</li>
+        <li><b>Field Boundaries:</b> Real GPS polygon boundaries for 30 agricultural plots (AOIs).</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📡 Paired with Multi-Temporal Remote Sensing</h3>
+      <ul>
+        <li><b>Copernicus Sentinel-2 L2A:</b> 10m–20m multispectral bands matched to field visit dates.</li>
+        <li><b>Derived Indices:</b> Multi-temporal <code>NDVI</code>, <code>NDWI</code>, and <code>EVI</code> time series.</li>
+        <li><b>Climate Reanalysis:</b> NASA POWER & Open-Meteo solar radiation, VPD, temperature, wind & rainfall.</li>
+        <li><b>Purpose:</b> Calibrate & validate FAO-56 soil-water balance and Conformal ML predictions against real ground truth.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### 📋 Field Data Summary
+
+| Field Research Component | Ground-Truth Details (30 Live Plots) |
+| :--- | :--- |
+| **Total Study Plots** | 30 real agricultural fields with GPS polygon boundaries (AOIs) |
+| **Soil Sampling** | Physical soil profiling: texture, bulk density, field capacity & wilting point |
+| **Moisture Tracking** | On-ground soil moisture observations & depletion stages |
+| **Irrigation Records** | Primary farmer/field irrigation logs (dates, depth, frequency) |
+| **Crop Monitoring** | Ground crop phenology, growth stages & stage-specific $K_c$ values |
+| **Satellite Matching** | Date-aligned Sentinel-2 L2A imagery + NASA POWER / Open-Meteo weather |
 
 ---
 
@@ -30,7 +70,7 @@
 AgriScope was developed as a collaborative **BS Computer Science Final Year Project (Team of 2)**. Below is the breakdown of research and engineering ownership:
 
 * **Abeera Ejaz — Lead Researcher: Earth Observation, Soil Hydrology & AI4EO Modeling**
-  * **Primary Field & Soil Research:** Conducted ground-truth data collection across 30 agricultural fields, analyzing soil textures, moisture retention dynamics, and crop-specific water stress indicators.
+  * **Primary Field & Soil Research:** Conducted ground-truth data collection across **30 live agricultural fields**, analyzing soil textures, moisture retention dynamics, and crop-specific water stress indicators.
   * **Satellite Remote Sensing Pipeline:** Designed the Copernicus Sentinel-2 & STAC/GEE spectral ingestion workflow to extract multi-temporal vegetation and moisture indices (`NDVI`, `NDWI`, `EVI`).
   * **Physics-Informed ML & Validation:** Formulated the FAO-56 Penman-Monteith evapotranspiration ($ET_0 / ET_c$) and soil-water depletion features, trained the machine learning models (`agriscope_ml`), and validated predictions with **Conformal Uncertainty Quantification** and **SHAP Explainability**.
 * **Co-Developer — Full-Stack Systems & DevOps Engineering**
@@ -40,18 +80,34 @@ AgriScope was developed as a collaborative **BS Computer Science Final Year Proj
 
 ## ✨ Core Scientific & GeoData Science Architecture
 
-### 🛰️ 1. Multi-Source Earth Observation & Soil Data Fusion
-* **Copernicus Sentinel-2 & STAC Integration:** Automated ingestion of 10m–20m multispectral bands via **Google Earth Engine (GEE)** and **SpatioTemporal Asset Catalog (STAC)** APIs across custom field polygon geometries.
-* **Soil & Agro-Climatic Modeling:** Integrates field-level soil parameters (`soil.py`) with **NASA POWER** and **Open-Meteo** climate time series (solar radiation, vapor pressure deficit, wind speed, temperature, and precipitation).
-
-### 🔬 2. Hybrid Physics-Informed Machine Learning (`agriscope_ml`)
-* **FAO-56 Penman-Monteith Physics Engine:** Computes reference evapotranspiration ($ET_0$) and stage-specific crop evapotranspiration ($ET_c = K_c \times ET_0$) alongside dynamic soil water depletion tracking.
-* **Conformal Prediction (Uncertainty Quantification):** Wraps trained models (`model.joblib` + `conformal.joblib`) with distribution-free prediction intervals so agronomists receive statistically calibrated confidence bounds rather than blind point estimates.
-* **Explainable AI (XAI) & Drift Detection:** Integrated **SHAP** feature attribution (`ShapBarChart`) to interpret soil vs. spectral drivers per field, paired with automated **Model Cards** and **Concept/Data Drift** monitoring.
-
-### 🏗️ 3. Full-Stack Geospatial Platform
-* **Interactive Geo-Analytics UI (React + TypeScript):** Custom polygon field delineation (`FieldPolygonMap`), location point-picker, **What-If Agronomic Sandbox**, and bilingual localization (**English & Urdu**).
-* **Production Backend & Observability:** FastAPI v1 REST API, PostgreSQL + Alembic migrations, MinIO object storage, Celery workers, and Prometheus + Grafana telemetry.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛰️ 1. Multi-Source EO & Soil Fusion</h3>
+      <ul>
+        <li><b>Copernicus Sentinel-2 & STAC:</b> Automated ingestion of 10m–20m multispectral bands via <b>Google Earth Engine (GEE)</b> and <b>STAC APIs</b> across custom field polygons.</li>
+        <li><b>Soil & Agro-Climatic Modeling:</b> Integrates field-level soil parameters (<code>soil.py</code>) from 30 real plots with <b>NASA POWER</b> and <b>Open-Meteo</b> climate time series (solar radiation, VPD, wind speed, temperature, rainfall).</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔬 2. Physics-Informed ML Engine</h3>
+      <ul>
+        <li><b>FAO-56 Penman-Monteith:</b> Computes reference evapotranspiration (<i>ET₀</i>) and stage-specific crop evapotranspiration (<i>ETc = Kc × ET₀</i>) with dynamic soil water depletion tracking.</li>
+        <li><b>Conformal Prediction:</b> Wraps trained models (<code>model.joblib</code> + <code>conformal.joblib</code>) with distribution-free prediction intervals for calibrated confidence bounds.</li>
+        <li><b>XAI & Drift Detection:</b> Integrated <b>SHAP</b> feature attribution (<code>ShapBarChart</code>), Model Cards, and Concept/Data Drift monitoring.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🏗️ 3. Full-Stack Geospatial Platform</h3>
+      <ul>
+        <li><b>Interactive Geo-Analytics UI (React + TypeScript):</b> Custom polygon field delineation (<code>FieldPolygonMap</code>), location point-picker, <b>What-If Agronomic Sandbox</b>, and bilingual localization (<b>English & Urdu</b>).</li>
+        <li><b>Production Backend & Observability:</b> FastAPI v1 REST API, PostgreSQL + Alembic migrations, MinIO object storage, Celery workers, and Prometheus + Grafana telemetry.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -59,9 +115,9 @@ AgriScope was developed as a collaborative **BS Computer Science Final Year Proj
 
 ```mermaid
 flowchart LR
-    subgraph EO["🌍 Earth Observation, Soil & Climate"]
+    subgraph EO["🌍 Real Field Data & Earth Observation"]
         S2["Copernicus Sentinel-2\n(GEE / STAC API)"]
-        SOIL["30 Agricultural Fields\n(Soil Profiles & Ground Logs)"]
+        SOIL["30 Live Agricultural Fields\n(Primary Soil Profiles & Logs)"]
         WX["NASA POWER &\nOpen-Meteo Reanalysis"]
     end
 
@@ -76,30 +132,83 @@ flowchart LR
     end
 
     S2 & SOIL & WX --> PHY --> MOD --> API <--> UI
-📊 Experimental Dataset & SpecificationsDimensionTechnical SpecificationGround Study Area30 Agricultural Fields (Polygon boundaries, soil profiles, crop stages & irrigation logs)Earth ObservationCopernicus Sentinel-2 L2A (10m–20m spatial resolution; NDVI, NDWI, EVI time series)Meteorological ReanalysisNASA POWER & Open-Meteo daily/hourly agro-climatic variablesAgronomic PhysicsFAO-56 Penman-Monteith $ET_0$, Crop Coefficients ($K_c$), Soil Water DepletionML Artifacts & GovernanceVersioned registry (v1.0) with Parquet background datasets, SHA-256 checksums & Model Cards🖼️ Visual Showcase & Platform Preview💡 Note: Upload your dashboard screenshots inside docs/images/ in your GitHub repository to render them cleanly in the gallery below.Interactive Field Polygon MappingVegetation Indices & ETc​ ForecastingCustom AOI delineation & spatial soil-crop monitoringMulti-temporal Sentinel-2 NDVI & Penman-Monteith trendsSHAP Feature ExplainabilityWhat-If Irrigation SandboxTransparent soil & spectral attribution per predictionInteractive scenario simulation for water optimization
-📂 Repository Structure
+```
 
+---
+
+## 📊 Experimental Dataset & Technical Specifications
+
+| Dimension | Technical Specification |
+| :--- | :--- |
+| **Ground Study Area** | **30 live agricultural fields** (Primary field research: polygon boundaries, soil profiles, crop stages & irrigation logs) |
+| **Earth Observation** | Copernicus Sentinel-2 L2A (10m–20m spatial resolution; NDVI, NDWI, EVI time series) |
+| **Meteorological Reanalysis** | NASA POWER & Open-Meteo daily/hourly agro-climatic variables |
+| **Agronomic Physics** | FAO-56 Penman-Monteith $ET_0$, Crop Coefficients ($K_c$), Soil Water Depletion |
+| **ML Artifacts & Governance** | Versioned registry (v1.0) with Parquet background datasets, SHA-256 checksums & Model Cards |
+
+---
+
+## 🖼️ Visual Showcase & Platform Preview
+
+> 💡 **Note:** Upload your dashboard screenshots inside `docs/images/` in your GitHub repository to render them cleanly in the gallery below.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h4>🗺️ Interactive Field Polygon Mapping</h4>
+      <p><i>Custom AOI delineation & spatial soil-crop monitoring</i></p>
+      <img src="docs/images/field_map.png" alt="Interactive Field Polygon Mapping" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <h4>📈 Vegetation Indices & ETc Forecasting</h4>
+      <p><i>Multi-temporal Sentinel-2 NDVI & Penman-Monteith trends</i></p>
+      <img src="docs/images/ndvi_forecast.png" alt="Vegetation Indices & ETc Forecasting" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h4>🔍 SHAP Feature Explainability</h4>
+      <p><i>Transparent soil & spectral attribution per prediction</i></p>
+      <img src="docs/images/shap_xai.png" alt="SHAP Feature Explainability" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <h4>🧪 What-If Irrigation Sandbox</h4>
+      <p><i>Interactive scenario simulation for water optimization</i></p>
+      <img src="docs/images/what_if_sandbox.png" alt="What-If Irrigation Sandbox" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📂 Repository Structure
+
+```text
 agriscope/
 ├── ml/                       # Standalone agriscope_ml scientific & ML package
 │   └── agriscope_ml/
 │       ├── physics/          # FAO-56 Penman-Monteith equations & crop coefficient models
-│       ├── data/             # NASA POWER ingestion, field dataset loaders & preprocessing
+│       ├── data/             # NASA POWER ingestion, 30-field dataset loaders & preprocessing
 │       ├── train.py          # Model training, Conformal calibration & Model Card generation
 │       └── explain.py        # SHAP explainability & statistical drift evaluation
 ├── backend/                  # FastAPI application, Alembic migrations, Celery workers & tests
 │   └── app/
-│       ├── core/soil.py      # Soil hydrology & moisture retention modeling
+│       ├── core/soil.py      # Soil hydrology & moisture retention modeling (30 live fields)
 │       ├── providers/        # Pluggable Satellite (GEE, STAC) & Weather (NASA POWER, Open-Meteo) adapters
 │       └── services/         # Irrigation, Remote Sensing, Model Drift & Prediction services
 ├── frontend/                 # React + TypeScript + Tailwind CSS dashboard (EN/UR localization)
 ├── artifacts/                # Versioned ML binaries (.joblib), conformal calibrators & checksums
 ├── infra/                    # Nginx reverse proxy, Prometheus alerting & Grafana dashboards
-└── docs/                     # System architecture, API specs, ML documentation & decision logs
+└── docs/                     # System architecture, field research, API specs & ML documentation
+```
 
-🚀 Quickstart (Local Deployment)
-Bash
+---
+
+## 🚀 Quickstart (Local Deployment)
+
+```bash
 # 1. Clone the repository
-git clone [https://github.com/AbeeraEjaz/agriscope.git](https://github.com/AbeeraEjaz/agriscope.git)
+git clone https://github.com/AbeeraEjaz/agriscope.git
 cd agriscope
 
 # 2. Configure environment variables
@@ -107,15 +216,21 @@ cp .env.example .env
 
 # 3. Launch Backend, ML Worker, Frontend, PostgreSQL, Redis & Grafana
 docker-compose up --build -d
-Frontend Geo-Dashboard: http://localhost:5173
+```
 
-Interactive API Docs (Swagger): http://localhost:8000/docs
+* **Frontend Geo-Dashboard:** [http://localhost:5173](http://localhost:5173)
+* **Interactive API Docs (Swagger):** [http://localhost:8000/docs](http://localhost:8000/docs)
+* **Grafana Telemetry:** [http://localhost:3000](http://localhost:3000)
 
-Grafana Telemetry: http://localhost:3000
+---
 
-👩‍💻 Author & Contact
-Abeera Ejaz
+<div align="center">
 
-Bachelor of Science in Computer Science — COMSATS University Islamabad, Vehari Campus
+## 👩‍💻 Author & Contact
 
-Research Focus: AI for Earth Observation (AI4EO), Soil & Agricultural Remote Sensing, GeoData Science, and Sustainable Water Management
+**Abeera Ejaz**  
+*Bachelor of Science in Computer Science — COMSATS University Islamabad, Vehari Campus*
+
+**Research Focus:** AI for Earth Observation (AI4EO), Soil & Agricultural Remote Sensing, GeoData Science, and Sustainable Water Management
+
+</div>
