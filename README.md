@@ -4,7 +4,7 @@
 ### Physics-Informed AI4EO & Soil-Crop Intelligence Platform for Precision Irrigation
 
 **Lead Earth Observation, Soil Research & ML Modeling by [Abeera Ejaz](https://github.com/AbeeraEjaz)**  
-*Collaborative BSCS Final Year Project*
+*Collaborative BSCS Final Year Project — COMSATS University Islamabad, Vehari Campus*
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -20,48 +20,48 @@
 
 **AgriScope** is an end-to-end **AI for Earth Observation (AI4EO)** and **GeoData Science** platform engineered to bridge the gap between satellite remote sensing, soil hydrology, and farm-level decision-making. By fusing **Copernicus Sentinel-2** multispectral imagery, soil physical & moisture profiles, agro-meteorological reanalysis (**NASA POWER** & **Open-Meteo**), and agronomic physics (**FAO-56 Penman-Monteith Evapotranspiration**) with uncertainty-aware machine learning, AgriScope delivers precision irrigation recommendations and crop health diagnostics.
 
-> 🌾 **Real Ground-Truth Field Validation — 30 Live Agricultural Plots:**  
-> Unlike purely theoretical remote sensing pipelines or synthetic datasets, AgriScope is backed by **primary, real-world field research conducted across 30 live agricultural fields (plots)**. Ground-level soil characteristics, moisture retention, crop phenology, and actual irrigation logs were physically collected and paired with multi-temporal Sentinel-2 observations to calibrate and validate the soil-water balance and machine learning models.
+> 🌾 **Primary Ground-Truth Field Research — 30 Live Agricultural Plots (Vehari, Punjab):**  
+> Unlike purely theoretical remote sensing pipelines or synthetic datasets, AgriScope is backed by **primary field research conducted across 30 real agricultural plots (V01–V30)** in and around Vehari, Punjab, Pakistan. Baseline soil moisture, pH, temperature, and texture classes were physically measured and documented to serve as ground reference for calibrating and validating the platform.
 
 ---
 
-## 🛰️ Real-World Ground-Truth Field Data (30 Live Agricultural Plots)
+## 🛰️ Real-World Ground-Truth Soil Dataset (30 Live Plots)
 
-> ✅ **Not Synthetic — 100% Primary Field Research**
+> ✅ **Primary Field Research — Not Synthetic**
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 Ground Data Collected Across 30 Fields</h3>
+      <h3>🌱 Measured Field Variables (V01–V30)</h3>
       <ul>
-        <li><b>Soil Physical Properties:</b> Texture class, bulk density, field capacity, wilting point & moisture retention curves.</li>
-        <li><b>Moisture & Irrigation Logs:</b> Actual field irrigation events, water application depth & soil water depletion tracking.</li>
-        <li><b>Crop Phenology:</b> Stage-wise crop growth, sowing/harvest dates & crop coefficients (<i>Kc</i>).</li>
-        <li><b>Field Boundaries:</b> Real GPS polygon boundaries for 30 agricultural plots (AOIs).</li>
+        <li><b>Soil Texture Class:</b> Loam (13 plots), Silt Loam (8), Sandy Loam (7), Clay Loam (2).</li>
+        <li><b>Baseline Soil Moisture:</b> Mean <b>18.12%</b> (Range 12.60–24.50%).</li>
+        <li><b>Baseline Soil pH:</b> Mean <b>7.99</b> (Range 7.70–8.30).</li>
+        <li><b>Baseline Soil Temperature:</b> Mean <b>20.08°C</b> (Range 18.70–21.70°C).</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>📡 Paired with Multi-Temporal Remote Sensing</h3>
+      <h3>📍 Study Area & Sampling (Vehari, Punjab)</h3>
       <ul>
-        <li><b>Copernicus Sentinel-2 L2A:</b> 10m–20m multispectral bands matched to field visit dates.</li>
-        <li><b>Derived Indices:</b> Multi-temporal <code>NDVI</code>, <code>NDWI</code>, and <code>EVI</code> time series.</li>
-        <li><b>Climate Reanalysis:</b> NASA POWER & Open-Meteo solar radiation, VPD, temperature, wind & rainfall.</li>
-        <li><b>Purpose:</b> Calibrate & validate FAO-56 soil-water balance and Conformal ML predictions against real ground truth.</li>
+        <li><b>30 Anonymised Plots:</b> <code>V01</code>–<code>V30</code> across COMSATS Vehari surroundings, Mailsi Road, Chak 1/WB–563/EB, Daniwal, Machhiwal, Luddan Road, Karampur Link & Sharqi Colony.</li>
+        <li><b>Dominant Texture:</b> Loam accounts for <b>43.3%</b> of sampled fields.</li>
+        <li><b>Moisture Extremes:</b> Highest <b>24.5%</b> at V16 (Daniwal, Canal Link); lowest <b>12.6%</b> at V26 (Chak 9/WB).</li>
+        <li><b>Ground Reference:</b> Single-visit baseline dataset designed for future Sentinel-2 matching & repeat validation.</li>
       </ul>
     </td>
   </tr>
 </table>
 
-### 📋 Field Data Summary
+### 📋 Baseline Soil Conditions by Texture Class (n = 30)
 
-| Field Research Component | Ground-Truth Details (30 Live Plots) |
-| :--- | :--- |
-| **Total Study Plots** | 30 real agricultural fields with GPS polygon boundaries (AOIs) |
-| **Soil Sampling** | Physical soil profiling: texture, bulk density, field capacity & wilting point |
-| **Moisture Tracking** | On-ground soil moisture observations & depletion stages |
-| **Irrigation Records** | Primary farmer/field irrigation logs (dates, depth, frequency) |
-| **Crop Monitoring** | Ground crop phenology, growth stages & stage-specific $K_c$ values |
-| **Satellite Matching** | Date-aligned Sentinel-2 L2A imagery + NASA POWER / Open-Meteo weather |
+| Soil Texture | Plots (Share) | Mean Moisture (%) | pH Mean (Range) | Temp °C Mean (Range) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Loam** | 13 (43.3%) | 17.71 (16.20–19.50) | 8.00 (7.90–8.10) | 20.10 (19.60–20.60) |
+| **Silt Loam** | 8 (26.7%) | 21.35 (19.20–24.50) | 7.81 (7.70–7.90) | 19.24 (18.70–19.60) |
+| **Sandy Loam** | 7 (23.3%) | 13.64 (12.60–14.50) | 8.24 (8.20–8.30) | 21.33 (21.00–21.70) |
+| **Clay Loam** | 2 (6.7%) | 23.50 (23.20–23.80) | 7.75 (7.70–7.80) | 18.90 (18.80–19.00) |
+
+> 📄 **Full Field Report:** [`AgriScope_Vehari_Soil_Baseline_Research_Report_Final.pdf`](./AgriScope_Vehari_Soil_Baseline_Research_Report_Final.pdf) — includes complete 30-plot baseline table (Appendix A), summary statistics, texture distributions, and correlation analysis.
 
 ---
 
@@ -70,7 +70,7 @@
 AgriScope was developed as a collaborative **BS Computer Science Final Year Project (Team of 2)**. Below is the breakdown of research and engineering ownership:
 
 * **Abeera Ejaz — Lead Researcher: Earth Observation, Soil Hydrology & AI4EO Modeling**
-  * **Primary Field & Soil Research:** Conducted ground-truth data collection across **30 live agricultural fields**, analyzing soil textures, moisture retention dynamics, and crop-specific water stress indicators.
+  * **Primary Field & Soil Research:** Conducted physical baseline soil assessment across **30 agricultural plots in Vehari** (texture, moisture, pH, temperature) and authored the official baseline research report (Dec 2026).
   * **Satellite Remote Sensing Pipeline:** Designed the Copernicus Sentinel-2 & STAC/GEE spectral ingestion workflow to extract multi-temporal vegetation and moisture indices (`NDVI`, `NDWI`, `EVI`).
   * **Physics-Informed ML & Validation:** Formulated the FAO-56 Penman-Monteith evapotranspiration ($ET_0 / ET_c$) and soil-water depletion features, trained the machine learning models (`agriscope_ml`), and validated predictions with **Conformal Uncertainty Quantification** and **SHAP Explainability**.
 * **Co-Developer — Full-Stack Systems & DevOps Engineering**
@@ -86,7 +86,7 @@ AgriScope was developed as a collaborative **BS Computer Science Final Year Proj
       <h3>🛰️ 1. Multi-Source EO & Soil Fusion</h3>
       <ul>
         <li><b>Copernicus Sentinel-2 & STAC:</b> Automated ingestion of 10m–20m multispectral bands via <b>Google Earth Engine (GEE)</b> and <b>STAC APIs</b> across custom field polygons.</li>
-        <li><b>Soil & Agro-Climatic Modeling:</b> Integrates field-level soil parameters (<code>soil.py</code>) from 30 real plots with <b>NASA POWER</b> and <b>Open-Meteo</b> climate time series (solar radiation, VPD, wind speed, temperature, rainfall).</li>
+        <li><b>Soil & Agro-Climatic Modeling:</b> Integrates field-level soil parameters (<code>soil.py</code>) calibrated from the 30 Vehari plots with <b>NASA POWER</b> and <b>Open-Meteo</b> climate time series.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -117,7 +117,7 @@ AgriScope was developed as a collaborative **BS Computer Science Final Year Proj
 flowchart LR
     subgraph EO["🌍 Real Field Data & Earth Observation"]
         S2["Copernicus Sentinel-2\n(GEE / STAC API)"]
-        SOIL["30 Live Agricultural Fields\n(Primary Soil Profiles & Logs)"]
+        SOIL["30 Live Vehari Plots\n(V01–V30 Soil Baseline)"]
         WX["NASA POWER &\nOpen-Meteo Reanalysis"]
     end
 
@@ -140,7 +140,7 @@ flowchart LR
 
 | Dimension | Technical Specification |
 | :--- | :--- |
-| **Ground Study Area** | **30 live agricultural fields** (Primary field research: polygon boundaries, soil profiles, crop stages & irrigation logs) |
+| **Ground Study Area** | **30 live agricultural plots (V01–V30)** in Vehari, Punjab — primary soil baseline (moisture, pH, temperature, texture) |
 | **Earth Observation** | Copernicus Sentinel-2 L2A (10m–20m spatial resolution; NDVI, NDWI, EVI time series) |
 | **Meteorological Reanalysis** | NASA POWER & Open-Meteo daily/hourly agro-climatic variables |
 | **Agronomic Physics** | FAO-56 Penman-Monteith $ET_0$, Crop Coefficients ($K_c$), Soil Water Depletion |
@@ -188,18 +188,19 @@ agriscope/
 ├── ml/                       # Standalone agriscope_ml scientific & ML package
 │   └── agriscope_ml/
 │       ├── physics/          # FAO-56 Penman-Monteith equations & crop coefficient models
-│       ├── data/             # NASA POWER ingestion, 30-field dataset loaders & preprocessing
+│       ├── data/             # NASA POWER ingestion, 30-plot Vehari dataset loaders & preprocessing
 │       ├── train.py          # Model training, Conformal calibration & Model Card generation
 │       └── explain.py        # SHAP explainability & statistical drift evaluation
 ├── backend/                  # FastAPI application, Alembic migrations, Celery workers & tests
 │   └── app/
-│       ├── core/soil.py      # Soil hydrology & moisture retention modeling (30 live fields)
+│       ├── core/soil.py      # Soil hydrology & moisture retention modeling (30 live Vehari plots)
 │       ├── providers/        # Pluggable Satellite (GEE, STAC) & Weather (NASA POWER, Open-Meteo) adapters
 │       └── services/         # Irrigation, Remote Sensing, Model Drift & Prediction services
 ├── frontend/                 # React + TypeScript + Tailwind CSS dashboard (EN/UR localization)
 ├── artifacts/                # Versioned ML binaries (.joblib), conformal calibrators & checksums
 ├── infra/                    # Nginx reverse proxy, Prometheus alerting & Grafana dashboards
-└── docs/                     # System architecture, field research, API specs & ML documentation
+├── docs/                     # System architecture, soil baseline report, API specs & ML documentation
+└── AgriScope_Vehari_Soil_Baseline_Research_Report_Final.pdf  # Official 30-plot field dataset report
 ```
 
 ---
@@ -229,7 +230,8 @@ docker-compose up --build -d
 ## 👩‍💻 Author & Contact
 
 **Abeera Ejaz**  
-*Bachelor of Science in Computer Science — COMSATS University Islamabad, Vehari Campus*
+*Bachelor of Science in Computer Science — COMSATS University Islamabad, Vehari Campus*  
+📧 **Email:** [abeeraavan@gmail.com](mailto:abeeraavan@gmail.com)
 
 **Research Focus:** AI for Earth Observation (AI4EO), Soil & Agricultural Remote Sensing, GeoData Science, and Sustainable Water Management
 
