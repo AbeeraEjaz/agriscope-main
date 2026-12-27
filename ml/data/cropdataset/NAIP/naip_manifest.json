@@ -1,0 +1,46 @@
+{
+  "provider": "USDA Farm Service Agency - National Agriculture Imagery Program (NAIP)",
+  "collection_year": 2017,
+  "spatial_resolution": "1m (2017) / 0.6m (newer cycles)",
+  "patch_size": "240x240",
+  "coverage": "48 US States",
+  "total_target_images": 61154,
+  "sources": {
+    "usgs_earthexplorer": "https://earthexplorer.usgs.gov (Aerial Photography > NAIP)",
+    "planetary_computer_stac": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip",
+    "aws_open_data": "s3://naip-source / s3://naip-analytic",
+    "google_earth_engine": "ee.ImageCollection(\"USDA/NAIP/DOQQ\")"
+  },
+  "class_distribution": {
+    "Rice": {
+      "target_count": 11229,
+      "percentage": 18.3,
+      "region": "California, Arkansas, Louisiana, Texas"
+    },
+    "Wheat": {
+      "target_count": 11229,
+      "percentage": 18.3,
+      "region": "Kansas, Nebraska, North Dakota, South Dakota"
+    },
+    "Pulses": {
+      "target_count": 11229,
+      "percentage": 18.3,
+      "region": "Iowa, Illinois, Indiana, Ohio"
+    },
+    "Bajra": {
+      "target_count": 11229,
+      "percentage": 18.3,
+      "region": "Texas, Oklahoma, Kansas"
+    },
+    "Jowar": {
+      "target_count": 9732,
+      "percentage": 15.9,
+      "region": "Kansas, Texas, Nebraska"
+    },
+    "Sugarcane": {
+      "target_count": 6506,
+      "percentage": 10.6,
+      "region": "Florida, Louisiana, Texas"
+    }
+  }
+}

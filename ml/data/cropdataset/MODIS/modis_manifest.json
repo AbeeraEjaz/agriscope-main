@@ -1,0 +1,12 @@
+{
+  "provider": "NASA Earthdata / MODIS Surface Reflectance & Vegetation",
+  "sources": {
+    "earthdata_search": "https://search.earthdata.nasa.gov",
+    "appeears": "https://appeears.earthdatacloud.nasa.gov"
+  },
+  "products": [
+    "MOD09GA (Daily Surface Reflectance)",
+    "MOD13Q1 (16-Day NDVI/EVI)"
+  ],
+  "usage": "Live Satellite Map View (/satellite) layer metadata and regional analysis"
+}

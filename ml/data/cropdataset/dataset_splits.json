@@ -1,0 +1,4623 @@
+{
+  "summary": {
+    "Bajra": {
+      "total": 150,
+      "train": 105,
+      "val": 22,
+      "test": 23
+    },
+    "Jowar": {
+      "total": 150,
+      "train": 105,
+      "val": 22,
+      "test": 23
+    },
+    "Pulses": {
+      "total": 150,
+      "train": 105,
+      "val": 22,
+      "test": 23
+    },
+    "Rice": {
+      "total": 296,
+      "train": 207,
+      "val": 44,
+      "test": 45
+    },
+    "Sugarcane": {
+      "total": 150,
+      "train": 105,
+      "val": 22,
+      "test": 23
+    },
+    "Wheat": {
+      "total": 248,
+      "train": 173,
+      "val": 37,
+      "test": 38
+    }
+  },
+  "total_images": 1144,
+  "train": [
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7322_11467.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46024_26652.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10610_24956.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_13034.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14558_25334.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14644_22932.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23031_13904.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14883_25156.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23402_14212.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46918_27149.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9038_13864.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14647_22928.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7861_12227.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18078_27727.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7117_13146.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_12997.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7280_12666.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46322_26693.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8100_13523.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8061_12993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8097_13519.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25157.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12578.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23160_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8101_13520.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13995_26429.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23292_14747.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10602_24965.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18082_27727.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13996_26428.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7440_12581.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23094_13809.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6995_13216.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7118_13146.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14649_22924.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46066_27812.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46588_29496.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8350_12390.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7277_12668.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6997_13216.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46308_26687.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46064_27812.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12484.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23094_13807.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13993_26431.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16196_27044.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16114_26065.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23459_13574.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7327_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7326_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5306_12477.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23293_14747.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5305_12478.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8351_12393.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5301_12483.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14883_25157.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18081_27724.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46187_27616.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9040_13864.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8351_12390.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14648_22920.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14560_25334.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46068_27810.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14561_25332.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46320_26697.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46308_26688.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11466.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10607_24958.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23460_13572.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16704_24783.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12579.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16116_26067.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13995_26428.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46916_27147.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23153_13342.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18078_27723.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16122_25989.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16112_26063.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7278_12667.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12479.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5305_12476.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16113_26064.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16113_26065.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14559_25332.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16700_24784.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46321_26696.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10605_24966.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14649_22921.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46187_27613.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15722_24454.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23034_13907.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14652_22924.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9038_13862.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14560_25336.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23159_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16113_26063.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5306_12480.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16116_26063.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23400_14209.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8353_12390.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6995_13214.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46804_28420.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23399_14210.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14560_25333.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23162_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8351_12391.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7281_12668.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23031_13906.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8060_12993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6996_13216.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46802_28422.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46320_26695.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46188_27613.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13327.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12482.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7860_12227.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12581.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46586_29496.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7280_12665.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46802_28420.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23155_13342.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46917_27148.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7118_13148.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16113_26067.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23294_14747.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16702_24780.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6997_13214.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14232_26291.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13996_26429.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25154.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8349_12391.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46025_26651.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7114_13145.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12480.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23399_14212.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7278_12666.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9042_13863.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46323_26694.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7861_12229.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14881_25157.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23457_13572.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46310_26687.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12580.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_13032.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10609_24959.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7320_11464.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16115_26063.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13320.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7114_13148.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23294_14748.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13993_26428.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46307_26687.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14647_22932.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8097_13520.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8352_12392.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14231_26294.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23095_13807.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46590_29495.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13994_26428.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16196_27041.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16700_24781.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7280_12669.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23401_14209.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46915_27147.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12578.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46805_28422.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8060_12996.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18081_27726.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14559_25333.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11462.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46067_27814.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13321.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7863_12227.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8350_12393.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9041_13862.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46918_27145.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7115_13145.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23011_13326.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46309_26690.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13325.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46186_27616.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13995_26430.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14888_25154.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13997_26432.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14561_25336.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13328.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5300_12483.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23292_14749.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46320_26694.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18079_27726.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23162_13347.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46803_28420.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23011_13325.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13993_26432.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23460_13571.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16200_27044.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7278_12669.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18078_27726.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13324.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7277_12666.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16115_26067.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46309_26689.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46188_27616.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23161_13347.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8097_13523.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16196_27042.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14643_22932.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14884_25156.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23293_14750.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46310_26689.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16200_27040.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46322_26695.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23011_13328.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14652_22923.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8349_12393.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18082_27723.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23293_14746.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16118_25993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12481.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23155_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_13033.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14650_22924.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10609_24956.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23400_14210.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12576.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25151.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18078_27724.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7115_13148.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12479.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23154_13342.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46190_27615.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23153_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46589_29495.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46310_26686.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16119_25991.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8057_13030.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7439_12581.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46319_26695.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23093_13805.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23158_13348.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7445_12575.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23096_13806.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16703_24783.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14886_25154.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23153_13343.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9041_13861.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23154_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13994_26431.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10602_24964.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16700_24782.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23162_13348.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16122_25990.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14652_22922.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23160_13349.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14231_26291.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7320_11465.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46918_27147.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16122_25993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8351_12392.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14646_22932.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46023_26653.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14557_25334.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7862_12227.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14651_22921.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16703_24782.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46189_27615.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18081_27723.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12579.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13994_26432.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14887_25153.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46586_29497.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23093_13809.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13993_26429.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23294_14749.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16114_26067.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12476.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23460_13573.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23460_13575.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10605_24963.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16119_25989.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15726_24456.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7325_11459.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16701_24784.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46067_27812.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14886_25153.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7115_13146.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8055_13034.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8055_13033.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16122_25991.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46022_26651.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7320_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_12995.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16701_24780.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46587_29495.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46067_27810.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16116_26065.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13995_26431.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14233_26295.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23402_14209.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23092_13809.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7445_12577.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6998_13213.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46310_26688.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23152_13344.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10606_24963.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16703_24781.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14234_26292.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46915_27148.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7325_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46026_26653.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23014_13327.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6998_13214.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46023_26652.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7327_11462.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16701_24781.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46916_27145.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46026_26652.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11466.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12574.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18080_27726.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18078_27725.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46023_26651.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7864_12225.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23457_13573.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16112_26066.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46065_27810.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7445_12578.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15723_24455.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8056_13030.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6995_13215.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46589_29497.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8101_13523.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16116_26066.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14651_22924.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46321_26694.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7118_13145.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13996_26431.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8056_13034.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46186_27615.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14643_22930.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46589_29496.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16197_27041.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46068_27813.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14558_25332.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18082_27724.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7863_12228.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9041_13863.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16703_24784.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8055_13030.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8061_12996.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7117_13148.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23034_13906.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14884_25159.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14558_25333.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10602_24962.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23399_14211.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23155_13343.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7440_12578.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16115_26066.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5305_12477.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7862_12228.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7864_12229.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46915_27146.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12477.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46914_27146.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_12993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46064_27811.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23158_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9040_13863.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11460.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12574.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8061_12995.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_12996.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8100_13519.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23399_14209.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7862_12226.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14557_25335.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12478.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14645_22929.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23292_14748.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14644_22928.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14886_25155.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8099_13520.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23403_14210.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46587_29497.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23156_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23456_13575.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10609_24955.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23158_13347.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11467.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12577.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8101_13521.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23035_13905.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46066_27810.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14887_25151.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8098_13521.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46802_28421.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23032_13908.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23459_13572.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46187_27617.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23158_13349.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23160_13347.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18080_27727.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5305_12480.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46306_26686.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7281_12669.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7439_12578.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23010_13326.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23295_14748.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23152_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11464.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9042_13861.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46189_27614.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8352_12391.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5300_12484.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12482.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8349_12389.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23159_13348.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23152_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46323_26697.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15724_24454.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10609_24957.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23295_14750.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7439_12577.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7116_13147.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14647_22931.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23456_13572.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14230_26291.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23159_13349.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14648_22921.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23031_13908.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23295_14749.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11467.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16200_27043.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13996_26432.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46588_29497.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15724_24455.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46804_28422.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14649_22920.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14231_26292.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14560_25332.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15726_24453.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14234_26295.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23456_13571.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10604_24964.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7322_11466.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7863_12226.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16121_25991.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14643_22928.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12478.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23293_14748.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16197_27040.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16198_27041.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10610_24959.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12577.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12480.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8352_12393.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14650_22923.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6997_13213.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15726_24452.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6999_13217.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16114_26066.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7117_13147.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10610_24955.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8062_12996.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6997_13217.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46917_27146.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7321_11466.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23034_13905.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12575.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16198_27044.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46022_26652.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23010_13325.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14884_25158.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10602_24966.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46068_27814.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14560_25335.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7278_12665.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10606_24962.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25158.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7860_12229.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46587_29499.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13997_26431.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14889_25154.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16197_27043.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7114_13144.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14644_22930.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46320_26693.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7116_13144.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46801_28418.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16199_27040.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9040_13861.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11462.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7440_12577.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23457_13571.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_12994.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5306_12479.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23458_13575.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14650_22921.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12483.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23158_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13324.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46918_27146.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6998_13217.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46307_26688.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14645_22930.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14889_25151.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15725_24455.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14888_25151.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8353_12392.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46915_27149.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46804_28418.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46025_26654.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7439_12580.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7320_11467.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23459_13571.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13994_26430.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8099_13522.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16120_25989.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14643_22929.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14644_22929.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9042_13860.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23156_13343.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14645_22928.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46307_26686.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5305_12479.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16122_25992.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23459_13575.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6998_13215.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5301_12482.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16701_24782.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46064_27814.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9040_13862.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10603_24966.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16120_25991.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7116_13146.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9038_13863.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5301_12484.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10603_24962.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23154_13343.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46190_27617.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7117_13144.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46914_27148.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_13031.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7279_12668.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23094_13806.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7444_12578.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9039_13863.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46187_27614.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10608_24956.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15725_24452.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12481.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23093_13807.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12581.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23031_13907.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14561_25334.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46587_29498.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14886_25152.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9040_13860.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14558_25335.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7118_13147.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8353_12389.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46065_27814.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46588_29499.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14883_25159.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8352_12389.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16701_24783.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23403_14212.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46917_27147.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23011_13324.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46804_28421.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14557_25333.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7862_12225.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23161_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13997_26429.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46187_27615.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8349_12390.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6999_13216.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25152.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23296_14750.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14646_22928.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16704_24781.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14643_22931.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23033_13908.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7444_12576.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9038_13860.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12484.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8099_13521.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8062_12995.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23403_14211.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16119_25992.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7440_12580.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46805_28419.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46917_27145.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46190_27614.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16700_24780.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23153_13344.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12480.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23034_13904.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23153_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25155.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13326.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10605_24964.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9041_13860.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_13031.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46320_26696.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16121_25990.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7277_12667.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9042_13864.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14882_25156.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13327.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7279_12669.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23161_13348.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15723_24454.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46067_27811.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23096_13809.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7278_12668.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46590_29497.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16112_26067.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7325_11462.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46323_26693.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23095_13806.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15725_24454.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10605_24965.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46916_27148.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46188_27614.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46322_26694.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46805_28421.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7281_12666.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10611_24957.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14881_25156.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8097_13522.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15726_24455.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46308_26686.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46321_26697.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23296_14746.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23457_13575.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46805_28420.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13997_26428.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23160_13348.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14652_22920.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14887_25152.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23458_13574.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16114_26064.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8350_12391.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14232_26295.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23096_13807.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10602_24963.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23296_14749.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7327_11460.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14645_22931.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10611_24958.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15722_24455.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14557_25332.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15724_24453.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12481.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46024_26651.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23156_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16199_27041.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46590_29498.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14232_26294.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23014_13328.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16120_25990.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10603_24965.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14883_25160.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7326_11459.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46589_29499.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23156_13342.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16197_27042.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46188_27615.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16120_25992.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_12997.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13994_26429.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13323.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14883_25158.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23033_13904.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7322_11465.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14230_26295.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12575.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23010_13327.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7439_12579.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23295_14746.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7322_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15724_24456.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16115_26064.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46915_27145.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16703_24780.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23400_14211.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5301_12480.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8098_13522.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46068_27812.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23010_13328.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23095_13805.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23401_14211.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10603_24964.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46026_26654.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6999_13215.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14889_25155.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16702_24784.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8100_13521.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14881_25160.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18082_27725.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46306_26687.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15723_24453.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7116_13145.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12477.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16112_26065.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14233_26292.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8350_12392.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8060_12994.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23399_14208.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7321_11464.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12477.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12576.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46025_26653.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23456_13573.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_12993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23161_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46189_27616.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14233_26291.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16197_27044.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46022_26654.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25159.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_13030.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23094_13808.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13322.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46801_28419.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8057_13032.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15725_24456.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7440_12579.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23152_13343.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46801_28422.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14558_25336.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9038_13861.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10607_24956.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7864_12226.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46026_26651.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14889_25152.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16118_25989.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23460_13574.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46065_27811.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14232_26292.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7115_13144.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14232_26293.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7445_12576.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23458_13573.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_12994.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16200_27042.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7860_12228.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46587_29496.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46310_26690.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46306_26690.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46307_26689.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15726_24454.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23092_13805.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16115_26065.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46190_27613.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13996_26430.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23400_14212.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12578.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14559_25335.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8057_13033.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6998_13216.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12577.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13323.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46066_27813.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10603_24963.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23035_13908.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14648_22923.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7860_12225.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7863_12229.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23014_13324.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7444_12577.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23402_14211.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23093_13806.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12574.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46067_27813.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23457_13574.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16121_25992.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11460.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14651_22920.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11459.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10608_24959.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5300_12482.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9039_13861.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14887_25154.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_13032.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46064_27810.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14882_25159.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10611_24956.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14651_22923.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14882_25160.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23162_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23403_14209.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10605_24962.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46066_27811.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23296_14748.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14886_25151.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46309_26687.jpg",
+      "label": "Rice"
+    }
+  ],
+  "val": [
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8100_13522.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7326_11461.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14559_25336.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14881_25158.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46024_26654.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13320.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9039_13862.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7277_12669.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10611_24955.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13328.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23035_13904.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23161_13349.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46022_26653.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12579.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8101_13522.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16198_27040.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23034_13908.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13995_26432.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14231_26295.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7281_12665.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14882_25157.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46186_27614.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7325_11461.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16704_24780.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10604_24963.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16116_26064.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23032_13904.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13993_26430.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8061_12997.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16118_25992.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23295_14747.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7445_12574.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7115_13147.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16196_27040.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7280_12668.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16704_24784.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8062_12997.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8352_12390.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10607_24957.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23294_14746.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5300_12480.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12575.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7861_12226.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15722_24456.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23400_14208.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7320_11466.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46024_26650.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15724_24452.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12478.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12483.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8098_13523.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10609_24958.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8099_13519.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23096_13808.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23093_13808.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7279_12665.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7861_12228.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23155_13344.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14233_26294.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16119_25990.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46319_26697.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46186_27613.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18079_27724.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46064_27813.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11461.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46918_27148.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14884_25160.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23033_13906.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23293_14749.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5303_12484.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9039_13864.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14881_25159.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23162_13349.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23014_13325.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46323_26695.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_13997_26430.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7326_11460.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12483.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23401_14208.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14561_25335.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46024_26653.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12482.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14888_25152.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23092_13807.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14561_25333.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7279_12667.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8098_13520.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16196_27043.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8057_13031.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10610_24957.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23159_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46803_28422.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18079_27723.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10607_24959.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46307_26690.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10610_24958.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46322_26697.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7444_12575.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8353_12391.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14230_26293.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14559_25334.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7860_12226.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8349_12392.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11461.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9039_13860.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15723_24456.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15725_24453.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5306_12478.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46189_27617.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7321_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7281_12667.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8056_13032.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9042_13862.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23096_13805.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23011_13327.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46916_27149.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46801_28420.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14557_25336.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46590_29499.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10608_24957.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10604_24965.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14882_25158.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14234_26294.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15722_24453.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12476.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10607_24955.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8100_13520.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8057_13034.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23159_13347.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8062_12993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23033_13907.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7321_11467.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46023_26650.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46803_28419.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46308_26689.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23033_13905.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16200_27041.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23095_13808.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14888_25155.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16702_24782.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23458_13572.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46914_27147.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16702_24781.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46306_26688.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14887_25155.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16119_25993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7326_11462.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14234_26293.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8056_13033.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14888_25153.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23296_14747.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8353_12393.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_13033.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14646_22930.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46306_26689.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23095_13809.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16702_24783.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5304_12479.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46025_26652.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46068_27811.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18080_27725.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10606_24966.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46189_27613.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14645_22932.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23010_13324.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16199_27043.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14651_22922.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46022_26650.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6995_13217.jpg",
+      "label": "Bajra"
+    }
+  ],
+  "test": [
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23403_14208.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8060_12995.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23032_13907.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10606_24964.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12580.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46066_27814.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46065_27812.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10608_24958.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46588_29498.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46590_29496.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46802_28419.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23401_14210.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6999_13214.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23031_13905.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23402_14208.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10611_24959.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14647_22930.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16198_27042.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7325_11460.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46308_26690.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46917_27149.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46804_28419.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23402_14210.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16700_24783.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23155_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5301_12481.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16121_25989.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14648_22922.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11464.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14233_26293.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14648_22924.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23012_13325.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23294_14750.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7322_11464.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18080_27724.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_9041_13864.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14644_22931.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46586_29499.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8101_13519.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23094_13805.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8098_13519.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16198_27043.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18079_27725.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14649_22922.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14889_25153.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7327_11459.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23459_13573.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46589_29498.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8351_12389.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6996_13217.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8056_13031.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14884_25157.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18079_27727.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8062_12994.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7280_12667.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7863_12225.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_8350_12389.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7864_12228.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46322_26696.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46319_26696.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46065_27813.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23292_14750.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46586_29495.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8055_13032.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46803_28418.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18081_27725.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46186_27617.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6996_13213.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_16704_24782.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23154_13346.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7444_12574.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7441_12580.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15723_24452.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23154_13344.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7116_13148.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8061_12994.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46803_28421.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46323_26696.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46802_28418.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10608_24955.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14230_26294.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25160.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23152_13342.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23160_13345.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8060_12997.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16121_25993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6996_13214.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6995_13213.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46319_26693.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7118_13144.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8055_13031.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7327_11461.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16118_25990.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46321_26693.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8097_13521.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7442_12581.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_23156_13344.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16199_27042.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10604_24966.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_23401_14212.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23032_13906.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7862_12229.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16112_26064.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14650_22922.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46309_26686.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13326.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46023_26654.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16114_26063.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13322.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7279_12666.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7323_11465.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23035_13907.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16120_25993.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14234_26291.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18081_27727.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46914_27145.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14650_22920.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7114_13147.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5302_12476.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7114_13146.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6999_13213.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23032_13905.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7277_12665.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6997_13215.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_15722_24452.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46188_27617.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10604_24962.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23035_13906.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46914_27149.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_12995.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14649_22923.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7861_12225.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7321_11465.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11465.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_46916_27146.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46025_26650.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18082_27726.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14646_22931.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16118_25991.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_23292_14746.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_6996_13215.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_12996.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8058_13030.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23458_13571.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_18080_27723.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_16113_26066.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46319_26694.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23014_13326.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23092_13808.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46588_29495.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7443_12576.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_8099_13523.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46321_26695.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_46026_26650.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14652_22921.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11459.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_16_46190_27616.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_15_23456_13574.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46805_28418.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_15_7117_13145.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_15_7864_12227.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14231_26293.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Pulses/pulses_sat_16_46801_28421.jpg",
+      "label": "Pulses"
+    },
+    {
+      "path": "dataset/Sugarcane/sugarcane_sat_16_16199_27044.jpg",
+      "label": "Sugarcane"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_10606_24965.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_46586_29498.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25156.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Jowar/jowar_sat_16_14230_26292.jpg",
+      "label": "Jowar"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_8059_13034.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_16_46309_26688.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_7324_11463.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_15_23013_13321.jpg",
+      "label": "Wheat"
+    },
+    {
+      "path": "dataset/Bajra/bajra_sat_15_23092_13806.jpg",
+      "label": "Bajra"
+    },
+    {
+      "path": "dataset/Rice/rice_sat_15_5306_12476.jpg",
+      "label": "Rice"
+    },
+    {
+      "path": "dataset/Wheat/wheat_sat_16_14885_25153.jpg",
+      "label": "Wheat"
+    }
+  ]
+}
