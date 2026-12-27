@@ -156,12 +156,18 @@ agriscope-main/
 - Two-factor authentication is not yet enforced at login.
 - Docker deployment is untested.
 
-## 👩‍💻 Team
+## 👩‍💻 Team and Contributions
 
-A two-member Final Year Project.
+AgriScope is a joint Final Year Project. **Abeera Ejaz** and **Measum Shah** built it together.
 
-**Abeera Ejaz**: field soil research, remote sensing, machine learning and crop classification<br>
-**Co-developer**: full-stack development and DevOps
+The **30-plot soil data** (Vehari, V01–V30) was collected separately by **Abeera Ejaz**.
+
+| Member | Main contribution | GitHub |
+|---|---|---|
+| Abeera Ejaz | Most of the model training, 30-plot soil data collection | [@AbeeraEjaz](https://github.com/AbeeraEjaz) |
+| Measum Shah | Frontend development | [@Measum-Shah](https://github.com/Measum-Shah) |
+
+🔗 Teammate’s repository: [Measum-Shah/agriscope](https://github.com/Measum-Shah/agriscope)
 
 📧 abeeraavan@gmail.com
 
